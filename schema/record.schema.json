@@ -1,0 +1,127 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "US EPA PPLS Pesticide Label Rules Sample Dataset",
+  "type": "object",
+  "properties": {
+    "epa_reg_no": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Epa Reg No",
+      "description": "Field `epa_reg_no` from us-epa-ppls-pesticide-label-rules.",
+      "example": "100-1711"
+    },
+    "product_name": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Product Name",
+      "description": "Field `product_name` from us-epa-ppls-pesticide-label-rules.",
+      "example": "A21550 CP"
+    },
+    "registrant_name": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Registrant Name",
+      "description": "Field `registrant_name` from us-epa-ppls-pesticide-label-rules.",
+      "example": "SYNGENTA CROP PROTECTION, LLC"
+    },
+    "registration_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Registration Date",
+      "description": "Field `registration_date` from us-epa-ppls-pesticide-label-rules.",
+      "example": "2025-11-20"
+    },
+    "crop_site": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Crop Site",
+      "description": "Field `crop_site` from us-epa-ppls-pesticide-label-rules.",
+      "example": "CITRUS (FOLIAR TREATMENT)"
+    },
+    "target_pests_json": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Target Pests Json",
+      "description": "Field `target_pests_json` from us-epa-ppls-pesticide-label-rules.",
+      "example": "[\"CITRUS RUST MITE\", \"BROAD MITE\", \"SPIDER MITES\", \"TEXAS CITRUS MITE\", \"EUROPEAN RED MITE\", \"TWOSPOTTED SPIDER MITE\", \"LEAFMINERS\", \"THRIPS\", \"TOBACCO THRIPS\", \"CITRUS THRIPS\", \"FLEA BEETLES\", \"BEAN LEAF BEETLE\", \"CORN ROOTWORMS (LARVAE)\", \"COLORADO POTATO BEETLE\", \"PEPPER WEEVIL\"]"
+    },
+    "signal_word": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Signal Word",
+      "description": "Field `signal_word` from us-epa-ppls-pesticide-label-rules.",
+      "example": "CAUTION"
+    },
+    "rei_hours": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "title": "Rei Hours",
+      "description": "Field `rei_hours` from us-epa-ppls-pesticide-label-rules.",
+      "example": 12.0
+    },
+    "phi_days": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "title": "Phi Days",
+      "description": "Field `phi_days` from us-epa-ppls-pesticide-label-rules.",
+      "example": 1.0
+    },
+    "application_rates_json": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Application Rates Json",
+      "description": "Field `application_rates_json` from us-epa-ppls-pesticide-label-rules.",
+      "example": "[\"25 gal/A\", \"2 gallons per acre\", \"10 gal/A\", \"1.1 fl oz/A\", \"2.0 fl oz/A\", \"4.0 fl oz/A\", \"4.1 fl oz/A\", \"8.2 fl oz/A\", \"30 gal/A\", \"2.5 fl oz/A\", \"7.2 fl oz/A\", \"5 gal/A\"]"
+    },
+    "active_ingredients_json": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Active Ingredients Json",
+      "description": "Field `active_ingredients_json` from us-epa-ppls-pesticide-label-rules.",
+      "example": "[]"
+    },
+    "rotational_crop_restriction": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Rotational Crop Restriction",
+      "description": "Field `rotational_crop_restriction` from us-epa-ppls-pesticide-label-rules.",
+      "example": "6.0 RESTRICTIONS AND PRECAUTIONS"
+    },
+    "extraction_method": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Extraction Method",
+      "description": "Field `extraction_method` from us-epa-ppls-pesticide-label-rules.",
+      "example": "epa_ppls_pdf_verified"
+    }
+  },
+  "required": [
+    "epa_reg_no"
+  ]
+}

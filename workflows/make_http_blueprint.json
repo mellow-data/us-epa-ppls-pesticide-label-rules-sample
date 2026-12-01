@@ -1,0 +1,29 @@
+{
+  "name": "Apify Standby - us-epa-ppls-pesticide-label-rules",
+  "flow": [
+    {
+      "id": 1,
+      "module": "http:ActionSendData",
+      "version": 3,
+      "parameters": {},
+      "mapper": {
+        "url": "https://SyDLK6gxgwv005c5a.apify.actor/query",
+        "method": "post",
+        "headers": [
+          {
+            "name": "Authorization",
+            "value": "Bearer YOUR_APIFY_TOKEN"
+          },
+          {
+            "name": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "bodyType": "raw",
+        "contentType": "application/json",
+        "data": "{\"cropSite\": \"CORN\", \"maxItems\": 25}",
+        "parseResponse": true
+      }
+    }
+  ]
+}

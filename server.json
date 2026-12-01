@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mellow-data/us-epa-ppls-pesticide-label-rules",
+  "description": "Query US EPA PPLS pesticide label rules: REI hours, PHI days, signal words, rates.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/mellow-data/us-epa-ppls-pesticide-label-rules-sample",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://SyDLK6gxgwv005c5a.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token using your Apify API token (`Bearer <APIFY_TOKEN>`).",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
