@@ -1,10 +1,16 @@
+<p align="center">
+  <img src="https://mellowdata.net/logo.png" alt="Mellow Data logo" width="72" height="72">
+</p>
+
 # US EPA PPLS Pesticide Label Rules Sample Dataset
 
 Sample of agronomic pesticide label rules extracted from official US EPA PPLS stamped PDF labels (body pages only) with signal words plus REI hours and PHI days.
 
-This repository contains a **75-row sample** (`data/sample.csv`, `data/sample.parquet`, `data/sample.jsonl`) from the live production database (**4,257 records** as of 2026-12-01).
+This repository contains a **75-row sample** (`data/sample.csv`, `data/sample.parquet`, `data/sample.jsonl`) from the live Mellow Data database (**4,257 records**; query `GET https://api.mellowdata.net/v1/health` for exact live counts).
 
-**Full live API and MCP Server on Apify:** [https://apify.com/mellowbot/us-epa-ppls-pesticide-label-rules](https://apify.com/mellowbot/us-epa-ppls-pesticide-label-rules) ($22 / 1,000 records)
+**Direct REST API & Remote MCP (Mellow Data):** [https://mellowdata.net](https://mellowdata.net) (`https://api.mellowdata.net/v1/epa-labels` | `https://api.mellowdata.net/mcp`)
+
+**Apify Store Actor:** [https://apify.com/mellowbot/us-epa-ppls-pesticide-label-rules](https://apify.com/mellowbot/us-epa-ppls-pesticide-label-rules) ($22 / 1,000 records)
 
 ## Common Use Cases
 
@@ -77,3 +83,7 @@ curl -X POST "https://SyDLK6gxgwv005c5a.apify.actor/query" \
 - Apify Store Actor & Interactive Input UI: https://apify.com/mellowbot/us-epa-ppls-pesticide-label-rules
 - Apify LLM Markdown Spec (for Clay Sculptor / agents): https://apify.com/mellowbot/us-epa-ppls-pesticide-label-rules.md
 - Apify MCP Server Registry: https://mcp.apify.com?tools=mellowbot/us-epa-ppls-pesticide-label-rules
+- Mellow Data Portal & Direct API Keys: https://mellowdata.net
+- Direct Edge REST Endpoint: `https://api.mellowdata.net/v1/epa-labels` (health: `https://api.mellowdata.net/v1/health`)
+- Direct Remote MCP Endpoint: `https://api.mellowdata.net/mcp`
+- Support: `hello@mellowdata.net`
