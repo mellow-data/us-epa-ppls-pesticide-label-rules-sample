@@ -6,7 +6,7 @@
 
 Sample of agronomic pesticide label rules extracted from official US EPA PPLS stamped PDF labels (body pages only) with signal words plus REI hours and PHI days.
 
-This repository contains a **75-row sample** (`data/sample.csv`, `data/sample.parquet`, `data/sample.jsonl`) from the live Mellow Data database (**4,257 records**; query `GET https://api.mellowdata.net/v1/health` for exact live counts).
+This repository contains a **75-row sample** (`data/sample.csv`, `data/sample.parquet`, `data/sample.jsonl`) from the live Mellow Data database (**9,244 records**; query `GET https://api.mellowdata.net/v1/health` for exact live counts).
 
 **Direct REST API & Remote MCP (Mellow Data):** [https://mellowdata.net](https://mellowdata.net) (`https://api.mellowdata.net/v1/epa-labels` | `https://api.mellowdata.net/mcp`)
 
